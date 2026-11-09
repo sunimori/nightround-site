@@ -1,0 +1,91 @@
+{
+  "nightround": {
+    "name": "Nightround",
+    "origin": "https://nightround.sunimori.com",
+    "languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "ko",
+      "pt-BR",
+      "ru",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "sourceProject": "GuardRogueGame3",
+    "bundleId": "com.sunimori.nightround",
+    "productId": "com.sunimori.nightround.full",
+    "accent": "#dcac85",
+    "copy": {
+      "de": {
+        "name": "Nightround",
+        "genre": "Führe deinen Trupp durch die Dunkelheit",
+        "summary": "Trage das Laternenbanner durch das Moor. Deine Soldaten kämpfen dort, wo sein Licht hinfällt. Bleib in Bewegung, wähle deine Formation und halte bis zum Morgengrauen durch.",
+        "purchase": "Die erste Nacht samt Boss ist kostenlos. Ein Kauf schaltet die Nächte 2–3 und die letzte Konfrontation frei. Keine Werbung und keine käuflichen Stärkevorteile."
+      },
+      "en": {
+        "name": "Nightround",
+        "genre": "Lead your squad through the dark",
+        "summary": "Carry the lantern banner across the moor. Your soldiers fight where its light falls. Keep moving, choose your formation and make it to dawn.",
+        "purchase": "The first night, including its boss, is free. One purchase unlocks nights 2–3 and the final confrontation. No ads or paid power boosts."
+      },
+      "es": {
+        "name": "Nightround",
+        "genre": "Guía a tu escuadrón por la oscuridad",
+        "summary": "Lleva el estandarte con farol a través del páramo. Tus soldados luchan donde alcanza su luz. Sigue avanzando, elige la formación y sobrevive hasta el amanecer.",
+        "purchase": "La primera noche, incluido su jefe, es gratis. Una compra desbloquea las noches 2–3 y el enfrentamiento final. Sin anuncios ni mejoras de poder de pago."
+      },
+      "fr": {
+        "name": "Nightround",
+        "genre": "Guidez votre escouade dans les ténèbres",
+        "summary": "Portez la bannière à lanterne à travers la lande. Vos soldats combattent là où sa lumière se pose. Restez en mouvement, choisissez votre formation et tenez jusqu’à l’aube.",
+        "purchase": "La première nuit, avec son boss, est gratuite. Un achat débloque les nuits 2 et 3 ainsi que l’affrontement final. Sans publicité ni bonus de puissance payants."
+      },
+      "it": {
+        "name": "Nightround",
+        "genre": "Guida la tua squadra nell’oscurità",
+        "summary": "Porta lo stendardo con la lanterna attraverso la brughiera. I tuoi soldati combattono dove arriva la sua luce. Continua a muoverti, scegli la formazione e resisti fino all’alba.",
+        "purchase": "La prima notte, incluso il suo boss, è gratuita. Un acquisto sblocca le notti 2–3 e lo scontro finale. Niente pubblicità o potenziamenti a pagamento."
+      },
+      "ja": {
+        "name": "Nightround",
+        "genre": "灯りを掲げ、仲間と闇を進む",
+        "summary": "ランタンの旗を掲げて荒原を進もう。兵士はその光が届く場所で戦う。歩みを止めず、陣形を選び、夜明けまで生き延びよう。",
+        "purchase": "ボスを含む第一夜は無料。一度の購入で第二〜三夜と最後の決戦が解放されます。広告や能力強化の販売はありません。"
+      },
+      "ko": {
+        "name": "Nightround",
+        "genre": "어둠 속에서 분대를 이끄세요",
+        "summary": "등불이 달린 깃발을 들고 황야를 건너세요. 병사들은 그 빛이 닿는 곳에서 싸웁니다. 계속 움직이고 진형을 선택하며 새벽까지 살아남으세요.",
+        "purchase": "우두머리를 포함한 첫째 밤은 무료입니다. 한 번 구매하면 둘째와 셋째 밤, 최종 결전이 열립니다. 광고나 능력치 판매는 없습니다."
+      },
+      "pt-BR": {
+        "name": "Nightround",
+        "genre": "Lidere seu esquadrão pela escuridão",
+        "summary": "Carregue o estandarte com lanterna pelo charnecal. Seus soldados lutam onde a luz alcança. Continue em movimento, escolha a formação e resista até o amanhecer.",
+        "purchase": "A primeira noite, incluindo o chefe, é grátis. Uma compra libera as noites 2–3 e o confronto final. Sem anúncios ou bônus de poder pagos."
+      },
+      "ru": {
+        "name": "Nightround",
+        "genre": "Проведите отряд сквозь тьму",
+        "summary": "Несите знамя с фонарём через пустошь. Ваши солдаты сражаются там, куда падает его свет. Продолжайте движение, выбирайте строй и доживите до рассвета.",
+        "purchase": "Первая ночь вместе с её боссом бесплатна. Одна покупка открывает ночи 2–3 и финальную схватку. Без рекламы и платного усиления."
+      },
+      "zh-Hans": {
+        "name": "巡夜",
+        "genre": "举灯带队，穿过长夜",
+        "summary": "举起挂着灯的旗，带小队走过荒原。灯照到哪里，士兵就打到哪里。选择阵形、规划路线，一起撑到黎明。",
+        "purchase": "第一夜连同首领免费畅玩。一次购买解锁第二、第三夜与最终决战。没有广告，不卖数值。"
+      },
+      "zh-Hant": {
+        "name": "巡夜",
+        "genre": "舉燈帶隊，穿過長夜",
+        "summary": "舉起掛著燈的旗，帶小隊走過荒原。燈照到哪裡，士兵就打到哪裡。選擇陣形、規劃路線，一起撐到黎明。",
+        "purchase": "第一夜連同首領免費暢玩。一次購買解鎖第二、第三夜與最終決戰。沒有廣告，不販售數值加成。"
+      }
+    }
+  }
+}
