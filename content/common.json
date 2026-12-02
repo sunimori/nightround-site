@@ -33,7 +33,14 @@
     "websiteText": "Diese Website hat keine Konten, Formulare, Werbe-Tracker oder Analyseskripte. Der Hostinganbieter verarbeitet technische Anfragedaten wie IP-Adresse und Browserinformationen, um die Website bereitzustellen und zu schützen. Die Sprachwahl erfolgt über normale Seitenlinks; es wird kein Sprachprofil gespeichert.",
     "applePolicy": "Apples Datenschutzrichtlinie",
     "manageTitle": "Deine Daten verwalten",
-    "manageText": "Durch das Löschen der App werden ihre lokalen Daten entfernt. Geräte- und Cloud-Backups werden separat verwaltet. Wenn du die Löschung deiner Support-Nachrichten beantragen möchtest, schreibe an support@sunimori.com. Das Wiederherstellen eines Kaufs stellt den Zugriff wieder her, nicht den Spielstand."
+    "manageText": "Durch das Löschen der App werden ihre lokalen Daten entfernt. Geräte- und Cloud-Backups werden separat verwaltet. Wenn du die Löschung deiner Support-Nachrichten beantragen möchtest, schreibe an support@sunimori.com. Das Wiederherstellen eines Kaufs stellt den Zugriff wieder her, nicht den Spielstand.",
+    "appStore": "Laden im App Store",
+    "appStoreSub": "Kostenlos für iPhone",
+    "comingSoon": "Bald für iPhone",
+    "shotsTitle": "Ein Blick ins Spiel",
+    "featuresTitle": "Das erwartet dich",
+    "closingTitle": "Bereit, wenn die Nacht hereinbricht.",
+    "moreGames": "Weitere Spiele von Sunimori"
   },
   "en": {
     "native": "English",
@@ -69,7 +76,14 @@
     "websiteText": "This website has no accounts, forms, advertising trackers or analytics scripts. The hosting provider processes technical request information, such as IP addresses and browser details, to deliver and protect the website. Language selection uses ordinary page links; this site does not store a language profile.",
     "applePolicy": "Apple’s privacy policy",
     "manageTitle": "Manage your data",
-    "manageText": "Removing the app removes its local app data. Device and cloud backups are managed separately. To request deletion of support correspondence, email support@sunimori.com. Purchase restoration restores access, not saved progress."
+    "manageText": "Removing the app removes its local app data. Device and cloud backups are managed separately. To request deletion of support correspondence, email support@sunimori.com. Purchase restoration restores access, not saved progress.",
+    "appStore": "Download on the App Store",
+    "appStoreSub": "Free on iPhone",
+    "comingSoon": "Coming soon to iPhone",
+    "shotsTitle": "A look inside",
+    "featuresTitle": "What awaits",
+    "closingTitle": "Ready when night falls.",
+    "moreGames": "More games from Sunimori"
   },
   "es": {
     "native": "Español",
@@ -105,7 +119,14 @@
     "websiteText": "Este sitio no tiene cuentas, formularios, rastreadores publicitarios ni scripts de análisis. El proveedor de alojamiento procesa datos técnicos, como la dirección IP y datos del navegador, para servir y proteger el sitio. El idioma se cambia con enlaces normales; no se guarda un perfil de idioma.",
     "applePolicy": "Política de privacidad de Apple",
     "manageTitle": "Gestionar tus datos",
-    "manageText": "Eliminar la app borra sus datos locales. Las copias de seguridad del dispositivo y de la nube se gestionan por separado. Para solicitar la eliminación de los correos de soporte, escribe a support@sunimori.com. Restaurar una compra recupera el acceso, no el progreso guardado."
+    "manageText": "Eliminar la app borra sus datos locales. Las copias de seguridad del dispositivo y de la nube se gestionan por separado. Para solicitar la eliminación de los correos de soporte, escribe a support@sunimori.com. Restaurar una compra recupera el acceso, no el progreso guardado.",
+    "appStore": "Descárgalo en el App Store",
+    "appStoreSub": "Gratis para iPhone",
+    "comingSoon": "Pronto en iPhone",
+    "shotsTitle": "Un vistazo al juego",
+    "featuresTitle": "Lo que te espera",
+    "closingTitle": "Listo para cuando caiga la noche.",
+    "moreGames": "Más juegos de Sunimori"
   },
   "fr": {
     "native": "Français",
@@ -141,7 +162,14 @@
     "websiteText": "Ce site ne comporte aucun compte, formulaire, traceur publicitaire ou script d’analyse. L’hébergeur traite les données techniques des requêtes, comme l’adresse IP et les informations du navigateur, pour fournir et protéger le site. La langue se choisit par des liens ordinaires ; aucun profil linguistique n’est enregistré.",
     "applePolicy": "Politique de confidentialité d’Apple",
     "manageTitle": "Gérer vos données",
-    "manageText": "Supprimer l’app efface ses données locales. Les sauvegardes de l’appareil et du cloud se gèrent séparément. Pour demander la suppression des échanges avec l’assistance, écrivez à support@sunimori.com. Restaurer un achat rétablit l’accès, pas la progression sauvegardée."
+    "manageText": "Supprimer l’app efface ses données locales. Les sauvegardes de l’appareil et du cloud se gèrent séparément. Pour demander la suppression des échanges avec l’assistance, écrivez à support@sunimori.com. Restaurer un achat rétablit l’accès, pas la progression sauvegardée.",
+    "appStore": "Télécharger dans l’App Store",
+    "appStoreSub": "Gratuit sur iPhone",
+    "comingSoon": "Bientôt sur iPhone",
+    "shotsTitle": "Un aperçu du jeu",
+    "featuresTitle": "Ce qui vous attend",
+    "closingTitle": "Prêt quand la nuit tombe.",
+    "moreGames": "Autres jeux de Sunimori"
   },
   "it": {
     "native": "Italiano",
@@ -177,7 +205,14 @@
     "websiteText": "Questo sito non contiene account, moduli, tracker pubblicitari o script di analisi. Il fornitore di hosting tratta dati tecnici delle richieste, come indirizzo IP e informazioni del browser, per fornire e proteggere il sito. La lingua si cambia con normali collegamenti; non viene salvato un profilo linguistico.",
     "applePolicy": "Informativa sulla privacy di Apple",
     "manageTitle": "Gestire i tuoi dati",
-    "manageText": "Eliminando l’app vengono rimossi i suoi dati locali. I backup del dispositivo e del cloud sono gestiti separatamente. Per chiedere l’eliminazione della corrispondenza con l’assistenza, scrivi a support@sunimori.com. Ripristinare un acquisto restituisce l’accesso, non i progressi salvati."
+    "manageText": "Eliminando l’app vengono rimossi i suoi dati locali. I backup del dispositivo e del cloud sono gestiti separatamente. Per chiedere l’eliminazione della corrispondenza con l’assistenza, scrivi a support@sunimori.com. Ripristinare un acquisto restituisce l’accesso, non i progressi salvati.",
+    "appStore": "Scarica su App Store",
+    "appStoreSub": "Gratis su iPhone",
+    "comingSoon": "Presto su iPhone",
+    "shotsTitle": "Uno sguardo al gioco",
+    "featuresTitle": "Cosa ti aspetta",
+    "closingTitle": "Pronti quando cala la notte.",
+    "moreGames": "Altri giochi di Sunimori"
   },
   "ja": {
     "native": "日本語",
@@ -213,7 +248,14 @@
     "websiteText": "このサイトにはアカウント、フォーム、広告トラッカー、解析スクリプトがありません。ホスティング事業者は、サイトの配信と保護のために IP アドレスやブラウザ情報などの技術的なリクエスト情報を処理します。言語は通常のページリンクで切り替え、言語プロフィールは保存しません。",
     "applePolicy": "Apple のプライバシーポリシー",
     "manageTitle": "データの管理",
-    "manageText": "アプリを削除すると、アプリ内のローカルデータが削除されます。端末やクラウドのバックアップは別途管理されます。サポートメールの削除をご希望の場合は support@sunimori.com にご連絡ください。購入の復元は利用権のみを戻し、セーブデータは戻しません。"
+    "manageText": "アプリを削除すると、アプリ内のローカルデータが削除されます。端末やクラウドのバックアップは別途管理されます。サポートメールの削除をご希望の場合は support@sunimori.com にご連絡ください。購入の復元は利用権のみを戻し、セーブデータは戻しません。",
+    "appStore": "App Store でダウンロード",
+    "appStoreSub": "iPhone 向け・無料",
+    "comingSoon": "iPhone 向けに近日配信",
+    "shotsTitle": "ゲームの様子",
+    "featuresTitle": "このゲームの特長",
+    "closingTitle": "夜が来たら、はじめよう。",
+    "moreGames": "Sunimori のほかのゲーム"
   },
   "ko": {
     "native": "한국어",
@@ -249,7 +291,14 @@
     "websiteText": "이 웹사이트에는 계정, 양식, 광고 추적기, 분석 스크립트가 없습니다. 호스팅 제공업체는 웹사이트 제공과 보호를 위해 IP 주소, 브라우저 정보 등의 기술적 요청 정보를 처리합니다. 언어는 일반 페이지 링크로 변경하며 언어 프로필을 저장하지 않습니다.",
     "applePolicy": "Apple 개인정보 처리방침",
     "manageTitle": "데이터 관리",
-    "manageText": "앱을 삭제하면 앱의 로컬 데이터가 삭제됩니다. 기기 및 클라우드 백업은 별도로 관리됩니다. 지원 이메일 삭제를 요청하려면 support@sunimori.com으로 연락해 주세요. 구입 복원은 이용 권한만 복원하며 저장된 진행 상황은 복구하지 않습니다."
+    "manageText": "앱을 삭제하면 앱의 로컬 데이터가 삭제됩니다. 기기 및 클라우드 백업은 별도로 관리됩니다. 지원 이메일 삭제를 요청하려면 support@sunimori.com으로 연락해 주세요. 구입 복원은 이용 권한만 복원하며 저장된 진행 상황은 복구하지 않습니다.",
+    "appStore": "App Store에서 다운로드",
+    "appStoreSub": "iPhone용 무료",
+    "comingSoon": "iPhone 출시 예정",
+    "shotsTitle": "게임 미리 보기",
+    "featuresTitle": "게임 특징",
+    "closingTitle": "밤이 오면, 시작하세요.",
+    "moreGames": "Sunimori의 다른 게임"
   },
   "pt-BR": {
     "native": "Português (Brasil)",
@@ -285,7 +334,14 @@
     "websiteText": "Este site não tem contas, formulários, rastreadores de anúncios ou scripts de análise. O provedor de hospedagem processa informações técnicas, como endereço IP e dados do navegador, para disponibilizar e proteger o site. A troca de idioma usa links comuns; nenhum perfil de idioma é salvo.",
     "applePolicy": "Política de privacidade da Apple",
     "manageTitle": "Gerenciar seus dados",
-    "manageText": "Excluir o app remove os dados locais dele. Os backups do dispositivo e da nuvem são gerenciados separadamente. Para solicitar a exclusão das mensagens de suporte, escreva para support@sunimori.com. Restaurar uma compra recupera o acesso, não o progresso salvo."
+    "manageText": "Excluir o app remove os dados locais dele. Os backups do dispositivo e da nuvem são gerenciados separadamente. Para solicitar a exclusão das mensagens de suporte, escreva para support@sunimori.com. Restaurar uma compra recupera o acesso, não o progresso salvo.",
+    "appStore": "Baixar na App Store",
+    "appStoreSub": "Grátis para iPhone",
+    "comingSoon": "Em breve para iPhone",
+    "shotsTitle": "Uma olhada no jogo",
+    "featuresTitle": "O que te espera",
+    "closingTitle": "Pronto para quando a noite cair.",
+    "moreGames": "Mais jogos da Sunimori"
   },
   "ru": {
     "native": "Русский",
@@ -321,7 +377,14 @@
     "websiteText": "На сайте нет аккаунтов, форм, рекламных трекеров или аналитических скриптов. Хостинг-провайдер обрабатывает технические сведения запросов, например IP-адрес и данные браузера, для работы и защиты сайта. Язык меняется обычными ссылками; языковой профиль не сохраняется.",
     "applePolicy": "Политика конфиденциальности Apple",
     "manageTitle": "Управление данными",
-    "manageText": "Удаление приложения удаляет его локальные данные. Резервные копии устройства и облака управляются отдельно. Чтобы запросить удаление переписки с поддержкой, напишите на support@sunimori.com. Восстановление покупки возвращает доступ, но не сохранённый прогресс."
+    "manageText": "Удаление приложения удаляет его локальные данные. Резервные копии устройства и облака управляются отдельно. Чтобы запросить удаление переписки с поддержкой, напишите на support@sunimori.com. Восстановление покупки возвращает доступ, но не сохранённый прогресс.",
+    "appStore": "Загрузите в App Store",
+    "appStoreSub": "Бесплатно для iPhone",
+    "comingSoon": "Скоро на iPhone",
+    "shotsTitle": "Как выглядит игра",
+    "featuresTitle": "Что вас ждёт",
+    "closingTitle": "Готовы, когда опустится ночь.",
+    "moreGames": "Другие игры Sunimori"
   },
   "zh-Hans": {
     "native": "简体中文",
@@ -357,7 +420,14 @@
     "websiteText": "本网站没有账户、表单、广告追踪器或统计分析脚本。托管服务商会处理 IP 地址、浏览器信息等技术请求资料，以提供和保护网站。语言切换使用普通页面链接，本网站不保存语言偏好档案。",
     "applePolicy": "Apple 隐私政策",
     "manageTitle": "管理你的数据",
-    "manageText": "删除 App 会移除其本地应用数据；设备与云备份需分别管理。如需请求删除支持邮件，请发送邮件至 support@sunimori.com。恢复购买只恢复权益，不恢复游戏存档。"
+    "manageText": "删除 App 会移除其本地应用数据；设备与云备份需分别管理。如需请求删除支持邮件，请发送邮件至 support@sunimori.com。恢复购买只恢复权益，不恢复游戏存档。",
+    "appStore": "在 App Store 下载",
+    "appStoreSub": "iPhone 免费下载",
+    "comingSoon": "即将登陆 iPhone",
+    "shotsTitle": "游戏一览",
+    "featuresTitle": "游戏特色",
+    "closingTitle": "夜幕降临，就此启程。",
+    "moreGames": "Sunimori 的更多游戏"
   },
   "zh-Hant": {
     "native": "繁體中文",
@@ -393,6 +463,13 @@
     "websiteText": "本網站沒有帳號、表單、廣告追蹤器或統計分析指令碼。託管服務商會處理 IP 位址、瀏覽器資訊等技術請求資料，以提供及保護網站。語言切換使用一般頁面連結，本網站不儲存語言偏好檔案。",
     "applePolicy": "Apple 隱私政策",
     "manageTitle": "管理你的資料",
-    "manageText": "刪除 App 會移除其本機應用程式資料；裝置與雲端備份需分別管理。如需請求刪除支援郵件，請寄信至 support@sunimori.com。回復購買只回復權益，不回復遊戲存檔。"
+    "manageText": "刪除 App 會移除其本機應用程式資料；裝置與雲端備份需分別管理。如需請求刪除支援郵件，請寄信至 support@sunimori.com。回復購買只回復權益，不回復遊戲存檔。",
+    "appStore": "在 App Store 下載",
+    "appStoreSub": "iPhone 免費下載",
+    "comingSoon": "即將登陸 iPhone",
+    "shotsTitle": "遊戲一覽",
+    "featuresTitle": "遊戲特色",
+    "closingTitle": "夜幕降臨，就此啟程。",
+    "moreGames": "Sunimori 的更多遊戲"
   }
 }

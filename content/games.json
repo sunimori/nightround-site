@@ -24,68 +24,445 @@
         "name": "Nightround",
         "genre": "Führe deinen Trupp durch die Dunkelheit",
         "summary": "Trage das Laternenbanner durch das Moor. Deine Soldaten kämpfen dort, wo sein Licht hinfällt. Bleib in Bewegung, wähle deine Formation und halte bis zum Morgengrauen durch.",
-        "purchase": "Die erste Nacht samt Boss ist kostenlos. Ein Kauf schaltet die Nächte 2–3 und die letzte Konfrontation frei. Keine Werbung und keine käuflichen Stärkevorteile."
+        "purchase": "Die erste Nacht samt Boss ist kostenlos. Ein einmaliger In-App-Kauf schaltet die zweite und dritte Nacht samt Bossen frei. Kein Abo, keine Verbrauchskäufe, keine Werbung.",
+        "tagline": "Führe dein Heer bei Nacht",
+        "intro": "Hebe die Lampe und führe deine Truppe durch drei lange Nächte. Deine Soldaten kämpfen nur in ihrem Licht – jeder hat einen Namen, und Gefallene bleiben gefallen.",
+        "features": [
+          {
+            "title": "Marschieren oder halten",
+            "text": "Steuere mit einem Daumen. Bleib stehen, um die Standarte zu setzen und die Formation zu fixieren – doch wer zu lange bleibt, zieht die Schatten an."
+          },
+          {
+            "title": "Deine Truppe wächst",
+            "text": "Sammle Lampenöl und wähle eine von drei Karten: Soldaten anwerben, Veteranen befördern, Formation wechseln, Signale lernen, Relikte erhalten."
+          },
+          {
+            "title": "Drei Nächte, drei Bosse",
+            "text": "Heide, Friedhöfe, Sümpfe und alte Festungswälle auf generierten Karten – mit 18 Gegnertypen, Elitegegnern und drei Bossen."
+          },
+          {
+            "title": "Spiel, wie du willst",
+            "text": "Hochformat, automatische Spielstände, Linkshändermodus, Formmarkierungen für Farbenblinde und VoiceOver-Beschriftungen."
+          }
+        ],
+        "facts": [
+          "152 Karten",
+          "18 Gegnertypen",
+          "Offline spielbar",
+          "11 Sprachen"
+        ],
+        "shotCaptions": [
+          "Soldaten kämpfen im Licht der Lampe",
+          "Wähle eine von drei Karten",
+          "Bei Tagesanbruch: trainieren, handeln, Weg wählen",
+          "Glut schaltet Neues frei, keine Werte"
+        ]
       },
       "en": {
         "name": "Nightround",
         "genre": "Lead your squad through the dark",
         "summary": "Carry the lantern banner across the moor. Your soldiers fight where its light falls. Keep moving, choose your formation and make it to dawn.",
-        "purchase": "The first night, including its boss, is free. One purchase unlocks nights 2–3 and the final confrontation. No ads or paid power boosts."
+        "purchase": "The first night, including its boss, is free. One non-consumable in-app purchase unlocks nights two and three and their bosses. No subscription, no consumable purchases, no ads.",
+        "tagline": "Lead an army by lamplight",
+        "intro": "Raise the lamp and lead a company through three long nights. Your soldiers fight only inside its light — every one has a name, and the fallen stay fallen.",
+        "features": [
+          {
+            "title": "March or hold",
+            "text": "Move with one thumb; stand still to plant the standard, lock the formation and raise the lamp. Stay too long and the shadows gather."
+          },
+          {
+            "title": "Build your company",
+            "text": "Collect lamp oil and pick one of three cards: recruit, promote veterans, change formation, learn calls or take relics."
+          },
+          {
+            "title": "Three nights, three bosses",
+            "text": "Cross moors, graveyards, marshes and old ramparts on seeded maps against 18 enemy types, elites and three bosses."
+          },
+          {
+            "title": "Play your way",
+            "text": "Portrait one-thumb controls, automatic saves, a left-handed layout, colour-blind shape marks and VoiceOver labels."
+          }
+        ],
+        "facts": [
+          "152 cards",
+          "18 enemy types",
+          "Offline play",
+          "11 languages"
+        ],
+        "shotCaptions": [
+          "Your soldiers fight inside the lamp's light",
+          "Pick one of three cards",
+          "At dawn: drill, trade, choose the road",
+          "Embers unlock new choices, not stats"
+        ]
       },
       "es": {
         "name": "Nightround",
         "genre": "Guía a tu escuadrón por la oscuridad",
         "summary": "Lleva el estandarte con farol a través del páramo. Tus soldados luchan donde alcanza su luz. Sigue avanzando, elige la formación y sobrevive hasta el amanecer.",
-        "purchase": "La primera noche, incluido su jefe, es gratis. Una compra desbloquea las noches 2–3 y el enfrentamiento final. Sin anuncios ni mejoras de poder de pago."
+        "purchase": "La primera noche, incluido su jefe, es gratis. Una única compra integrada desbloquea las noches segunda y tercera y sus jefes. Sin suscripción, sin compras consumibles y sin anuncios.",
+        "tagline": "Un ejército a la luz del farol",
+        "intro": "Alza el farol y guía a tu compañía durante tres largas noches. Tus soldados solo luchan dentro de su luz: cada uno tiene nombre y los caídos no regresan.",
+        "features": [
+          {
+            "title": "Avanzar o resistir",
+            "text": "Muévete con un pulgar. Quédate quieto para plantar el estandarte y fijar la formación, pero no te quedes demasiado: las sombras se acumulan."
+          },
+          {
+            "title": "Forma tu compañía",
+            "text": "Recoge aceite y elige una de tres cartas: recluta, asciende veteranos, cambia de formación, aprende señales o consigue reliquias."
+          },
+          {
+            "title": "Tres noches, tres jefes",
+            "text": "Páramos, cementerios, pantanos y viejas murallas en mapas generados, con 18 tipos de enemigos, élites y tres jefes."
+          },
+          {
+            "title": "Juega a tu manera",
+            "text": "Controles verticales, guardado automático, modo zurdo, marcas con formas para daltónicos y etiquetas VoiceOver."
+          }
+        ],
+        "facts": [
+          "152 cartas",
+          "18 tipos de enemigos",
+          "Juego sin conexión",
+          "11 idiomas"
+        ],
+        "shotCaptions": [
+          "Tus soldados luchan a la luz del farol",
+          "Elige una de tres cartas",
+          "Al amanecer: entrena, comercia, elige camino",
+          "Las ascuas abren opciones, no atributos"
+        ]
       },
       "fr": {
         "name": "Nightround",
         "genre": "Guidez votre escouade dans les ténèbres",
         "summary": "Portez la bannière à lanterne à travers la lande. Vos soldats combattent là où sa lumière se pose. Restez en mouvement, choisissez votre formation et tenez jusqu’à l’aube.",
-        "purchase": "La première nuit, avec son boss, est gratuite. Un achat débloque les nuits 2 et 3 ainsi que l’affrontement final. Sans publicité ni bonus de puissance payants."
+        "purchase": "La première nuit et son boss sont gratuits. Un achat intégré unique débloque les deuxième et troisième nuits et leurs boss. Sans abonnement, sans achats consommables, sans publicité.",
+        "tagline": "Une armée dans la nuit",
+        "intro": "Levez la lampe et guidez votre compagnie à travers trois longues nuits. Vos soldats combattent uniquement dans sa lumière : chacun porte un nom, et les morts ne reviennent pas.",
+        "features": [
+          {
+            "title": "Marcher ou tenir",
+            "text": "Déplacez-vous d'un seul pouce. Arrêtez-vous pour planter l'étendard et fixer la formation, mais ne restez pas trop : les ombres se rassemblent."
+          },
+          {
+            "title": "Bâtissez votre compagnie",
+            "text": "Ramassez de l'huile et choisissez une carte parmi trois : recruter, promouvoir, changer de formation, apprendre des signaux ou obtenir des reliques."
+          },
+          {
+            "title": "Trois nuits, trois boss",
+            "text": "Landes, cimetières, marais et anciens remparts sur des cartes générées, face à 18 types d'ennemis, des élites et trois boss."
+          },
+          {
+            "title": "Jouez à votre façon",
+            "text": "Format portrait, sauvegardes automatiques, disposition pour gauchers, repères de forme pour daltoniens et libellés VoiceOver."
+          }
+        ],
+        "facts": [
+          "152 cartes",
+          "18 types d'ennemis",
+          "Jouable hors ligne",
+          "11 langues"
+        ],
+        "shotCaptions": [
+          "Vos soldats combattent dans la lumière",
+          "Choisissez une carte parmi trois",
+          "À l'aube : entraîner, commercer, choisir",
+          "Les braises ouvrent des choix, pas des stats"
+        ]
       },
       "it": {
         "name": "Nightround",
         "genre": "Guida la tua squadra nell’oscurità",
         "summary": "Porta lo stendardo con la lanterna attraverso la brughiera. I tuoi soldati combattono dove arriva la sua luce. Continua a muoverti, scegli la formazione e resisti fino all’alba.",
-        "purchase": "La prima notte, incluso il suo boss, è gratuita. Un acquisto sblocca le notti 2–3 e lo scontro finale. Niente pubblicità o potenziamenti a pagamento."
+        "purchase": "La prima notte, boss compreso, è gratuita. Un unico acquisto in-app sblocca la seconda e la terza notte con i rispettivi boss. Nessun abbonamento, nessun acquisto consumabile, nessuna pubblicità.",
+        "tagline": "Guida un esercito nella notte",
+        "intro": "Alza la lampada e guida la tua compagnia attraverso tre lunghe notti. I soldati combattono solo nella sua luce: ognuno ha un nome, e chi cade non torna.",
+        "features": [
+          {
+            "title": "Marciare o resistere",
+            "text": "Muoviti con un pollice. Fermati per piantare lo stendardo e bloccare la formazione, ma non restare troppo: le ombre si radunano."
+          },
+          {
+            "title": "Crea la tua compagnia",
+            "text": "Raccogli olio e scegli una carta fra tre: recluta, promuovi veterani, cambia formazione, impara segnali o ottieni reliquie."
+          },
+          {
+            "title": "Tre notti, tre boss",
+            "text": "Brughiere, cimiteri, paludi e antichi bastioni su mappe generate, contro 18 tipi di nemici, élite e tre boss."
+          },
+          {
+            "title": "Gioca a modo tuo",
+            "text": "Formato verticale, salvataggi automatici, disposizione per mancini, simboli per daltonici ed etichette VoiceOver."
+          }
+        ],
+        "facts": [
+          "152 carte",
+          "18 tipi di nemici",
+          "Gioco offline",
+          "11 lingue"
+        ],
+        "shotCaptions": [
+          "I soldati combattono nella luce",
+          "Scegli una carta fra tre",
+          "All'alba: addestra, commercia, scegli",
+          "Le braci sbloccano scelte, non statistiche"
+        ]
       },
       "ja": {
         "name": "Nightround",
         "genre": "灯りを掲げ、仲間と闇を進む",
         "summary": "ランタンの旗を掲げて荒原を進もう。兵士はその光が届く場所で戦う。歩みを止めず、陣形を選び、夜明けまで生き延びよう。",
-        "purchase": "ボスを含む第一夜は無料。一度の購入で第二〜三夜と最後の決戦が解放されます。広告や能力強化の販売はありません。"
+        "purchase": "最初の夜はボスまで無料。一度のアプリ内購入で第二夜、第三夜とそれぞれのボスを解放します。定期購入や消耗型アイテムの販売、広告はありません。",
+        "tagline": "灯りと旗で部隊を導く三夜",
+        "intro": "灯りを掲げ、兵士たちを率いて三つの長い夜を越えよう。兵士は灯りの中でだけ戦い、一人ひとりに名前があり、倒れた兵士は戻りません。",
+        "features": [
+          {
+            "title": "進むか、守るか",
+            "text": "親指一本で移動。立ち止まると旗を立て、陣形を固定して灯りを掲げます。長く留まれば影が集まります。"
+          },
+          {
+            "title": "部隊を育てる",
+            "text": "灯油を集め、三枚のカードから一枚を選択。募集、昇格、陣形変更、旗の合図、遺物で部隊を組み上げます。"
+          },
+          {
+            "title": "三つの夜、三体のボス",
+            "text": "シード生成の荒野、墓地、沼地、古い城壁を進み、18種の敵、精鋭、三体のボスに挑みます。"
+          },
+          {
+            "title": "自分らしく遊ぶ",
+            "text": "縦画面、自動保存、左手用配置、色の見分けを助ける形状マーク、VoiceOverラベルに対応。"
+          }
+        ],
+        "facts": [
+          "カード152枚",
+          "敵18種",
+          "オフラインで遊べる",
+          "11言語"
+        ],
+        "shotCaptions": [
+          "兵士は灯りの中で戦う",
+          "三枚のカードから一枚を選ぶ",
+          "夜明けに訓練・取引・次の道を選ぶ",
+          "残り火で解放するのは新たな選択肢"
+        ]
       },
       "ko": {
         "name": "Nightround",
         "genre": "어둠 속에서 분대를 이끄세요",
         "summary": "등불이 달린 깃발을 들고 황야를 건너세요. 병사들은 그 빛이 닿는 곳에서 싸웁니다. 계속 움직이고 진형을 선택하며 새벽까지 살아남으세요.",
-        "purchase": "우두머리를 포함한 첫째 밤은 무료입니다. 한 번 구매하면 둘째와 셋째 밤, 최종 결전이 열립니다. 광고나 능력치 판매는 없습니다."
+        "purchase": "첫 번째 밤은 보스까지 무료입니다. 일회성 앱 내 구입으로 두 번째와 세 번째 밤 및 보스를 해금합니다. 구독, 소모성 상품, 광고는 없습니다.",
+        "tagline": "등불 아래 군대를 이끌다",
+        "intro": "등불을 높이 들고 병사들을 이끌어 세 번의 긴 밤을 건너세요. 병사들은 그 빛 안에서만 싸우고, 모두 이름이 있으며, 쓰러진 병사는 돌아오지 않습니다.",
+        "features": [
+          {
+            "title": "전진할 것인가, 지킬 것인가",
+            "text": "엄지 하나로 이동하세요. 멈춰 서면 깃발을 꽂고 진형을 고정합니다. 오래 머물면 그림자가 몰려옵니다."
+          },
+          {
+            "title": "나만의 부대",
+            "text": "등유를 모아 카드 세 장 중 하나를 고르세요. 모집, 승급, 진형 변경, 신호, 유물로 부대를 꾸립니다."
+          },
+          {
+            "title": "세 번의 밤, 보스 셋",
+            "text": "시드로 생성되는 황야, 묘지, 늪, 오래된 성벽에서 적 18종, 정예, 보스 세 명과 맞서세요."
+          },
+          {
+            "title": "내 방식대로",
+            "text": "세로 화면, 자동 저장, 왼손 배치, 색 구분을 돕는 모양 표식, VoiceOver 레이블을 지원합니다."
+          }
+        ],
+        "facts": [
+          "카드 152장",
+          "적 18종",
+          "오프라인 플레이",
+          "11개 언어"
+        ],
+        "shotCaptions": [
+          "병사들은 등불 빛 안에서 싸웁니다",
+          "카드 세 장 중 하나를 고르세요",
+          "새벽: 훈련, 거래, 다음 길 선택",
+          "잔불은 능력치가 아닌 선택지를 해금"
+        ]
       },
       "pt-BR": {
         "name": "Nightround",
         "genre": "Lidere seu esquadrão pela escuridão",
         "summary": "Carregue o estandarte com lanterna pelo charnecal. Seus soldados lutam onde a luz alcança. Continue em movimento, escolha a formação e resista até o amanhecer.",
-        "purchase": "A primeira noite, incluindo o chefe, é grátis. Uma compra libera as noites 2–3 e o confronto final. Sem anúncios ou bônus de poder pagos."
+        "purchase": "A primeira noite, incluindo o chefe, é grátis. Uma única compra dentro do app libera a segunda e a terceira noite e seus chefes. Sem assinatura, sem compras consumíveis e sem anúncios.",
+        "tagline": "Lidere um exército à luz",
+        "intro": "Erga a lamparina e conduza sua companhia por três longas noites. Seus soldados só lutam dentro da luz: cada um tem um nome, e quem cai não volta.",
+        "features": [
+          {
+            "title": "Avançar ou resistir",
+            "text": "Mova-se com um polegar. Pare para fincar o estandarte e fixar a formação, mas não fique tempo demais: as sombras se juntam."
+          },
+          {
+            "title": "Forme sua companhia",
+            "text": "Recolha óleo e escolha uma entre três cartas: recrute, promova veteranos, mude de formação, aprenda sinais ou obtenha relíquias."
+          },
+          {
+            "title": "Três noites, três chefes",
+            "text": "Charnecas, cemitérios, pântanos e antigas muralhas em mapas gerados, contra 18 tipos de inimigos, elites e três chefes."
+          },
+          {
+            "title": "Jogue do seu jeito",
+            "text": "Tela vertical, salvamento automático, disposição para canhotos, marcas com formas para daltônicos e rótulos do VoiceOver."
+          }
+        ],
+        "facts": [
+          "152 cartas",
+          "18 tipos de inimigos",
+          "Jogue offline",
+          "11 idiomas"
+        ],
+        "shotCaptions": [
+          "Seus soldados lutam dentro da luz",
+          "Escolha uma entre três cartas",
+          "Ao amanhecer: treine, negocie, escolha",
+          "Brasas liberam opções, não atributos"
+        ]
       },
       "ru": {
         "name": "Nightround",
         "genre": "Проведите отряд сквозь тьму",
         "summary": "Несите знамя с фонарём через пустошь. Ваши солдаты сражаются там, куда падает его свет. Продолжайте движение, выбирайте строй и доживите до рассвета.",
-        "purchase": "Первая ночь вместе с её боссом бесплатна. Одна покупка открывает ночи 2–3 и финальную схватку. Без рекламы и платного усиления."
+        "purchase": "Первая ночь вместе с боссом бесплатна. Одна встроенная покупка открывает вторую и третью ночи и их боссов. Без подписки, расходуемых покупок и рекламы.",
+        "tagline": "Веди отряд сквозь ночь",
+        "intro": "Подними фонарь и проведи свой отряд через три долгие ночи. Солдаты сражаются только в его свете: у каждого есть имя, а павшие не возвращаются.",
+        "features": [
+          {
+            "title": "Идти или держать оборону",
+            "text": "Управляй одним пальцем. Остановись, чтобы установить знамя и закрепить строй, но не задерживайся: тени собираются вокруг."
+          },
+          {
+            "title": "Собери свой отряд",
+            "text": "Собирай масло и выбирай одну из трёх карт: нанимай солдат, повышай ветеранов, меняй строй, изучай сигналы, получай реликвии."
+          },
+          {
+            "title": "Три ночи, три босса",
+            "text": "Пустоши, кладбища, болота и старые укрепления на генерируемых картах: 18 видов врагов, элита и три босса."
+          },
+          {
+            "title": "Играй по-своему",
+            "text": "Вертикальный экран, автосохранение, режим для левшей, метки формы для дальтоников и подписи VoiceOver."
+          }
+        ],
+        "facts": [
+          "152 карты",
+          "18 видов врагов",
+          "Игра без интернета",
+          "11 языков"
+        ],
+        "shotCaptions": [
+          "Солдаты сражаются в свете фонаря",
+          "Выбери одну из трёх карт",
+          "На рассвете: учи, торгуй, выбирай путь",
+          "Угли открывают выбор, а не статы"
+        ]
       },
       "zh-Hans": {
         "name": "巡夜",
         "genre": "举灯带队，穿过长夜",
         "summary": "举起挂着灯的旗，带小队走过荒原。灯照到哪里，士兵就打到哪里。选择阵形、规划路线，一起撑到黎明。",
-        "purchase": "第一夜连同首领免费畅玩。一次购买解锁第二、第三夜与最终决战。没有广告，不卖数值。"
+        "purchase": "第一夜连同首领免费体验。一次非消耗型App内购买解锁第二、第三夜及其首领。没有订阅，没有消耗型商品，也没有广告。",
+        "tagline": "举灯执旗，带兵走过三个长夜",
+        "intro": "举灯执旗，带一队有名有姓的兵，走过三个长夜。兵只打灯圈里的敌人，倒下了就不会回来。",
+        "features": [
+          {
+            "title": "走，还是守",
+            "text": "一根拇指控制移动。松手站定一秒，旗就插下，阵形锁住，灯举高。但守得太久，影子就会聚来。"
+          },
+          {
+            "title": "组建你的队伍",
+            "text": "收集灯油，从三张牌中选一张：招兵、升阶、换阵形、学旗号、拿遗物。"
+          },
+          {
+            "title": "三个长夜，三位首领",
+            "text": "穿过由种子生成的荒原、墓园、沼泽和旧城垣，迎战18种敌人、精英与三位首领。"
+          },
+          {
+            "title": "按你的习惯游玩",
+            "text": "竖屏操作、自动存档、左手布局、用形状区分的色弱标记、VoiceOver标签。"
+          }
+        ],
+        "facts": [
+          "152张牌",
+          "18种敌人",
+          "可离线游玩",
+          "11种语言"
+        ],
+        "shotCaptions": [
+          "灯照到哪里，兵就打到哪里",
+          "三张牌里挑一张",
+          "黎明整训、交易、选下一条路",
+          "余烬解锁新选择，不加数值"
+        ]
       },
       "zh-Hant": {
         "name": "巡夜",
         "genre": "舉燈帶隊，穿過長夜",
         "summary": "舉起掛著燈的旗，帶小隊走過荒原。燈照到哪裡，士兵就打到哪裡。選擇陣形、規劃路線，一起撐到黎明。",
-        "purchase": "第一夜連同首領免費暢玩。一次購買解鎖第二、第三夜與最終決戰。沒有廣告，不販售數值加成。"
+        "purchase": "第一夜連同首領免費體驗。一次非消耗型App內購買解鎖第二、第三夜及其首領。沒有訂閱，沒有消耗型商品，也沒有廣告。",
+        "tagline": "舉燈執旗，帶兵走過三個長夜",
+        "intro": "舉燈執旗，帶一隊有名有姓的兵，走過三個長夜。兵只打燈圈裡的敵人，倒下了就不會回來。",
+        "features": [
+          {
+            "title": "走，還是守",
+            "text": "一根拇指控制移動。鬆手站定一秒，旗就插下，陣形鎖住，燈舉高。但守得太久，影子就會聚來。"
+          },
+          {
+            "title": "組建你的隊伍",
+            "text": "收集燈油，從三張牌中選一張：招兵、升階、換陣形、學旗號、拿遺物。"
+          },
+          {
+            "title": "三個長夜，三位首領",
+            "text": "穿過由種子生成的荒原、墓園、沼澤和舊城垣，迎戰18種敵人、精英與三位首領。"
+          },
+          {
+            "title": "按你的習慣遊玩",
+            "text": "直向操作、自動存檔、左手配置、用形狀區分的色弱標記、VoiceOver標籤。"
+          }
+        ],
+        "facts": [
+          "152張牌",
+          "18種敵人",
+          "可離線遊玩",
+          "11種語言"
+        ],
+        "shotCaptions": [
+          "燈照到哪裡，兵就打到哪裡",
+          "三張牌裡挑一張",
+          "黎明整訓、交易、選下一條路",
+          "餘燼解鎖新選擇，不加數值"
+        ]
       }
-    }
+    },
+    "store": "https://apps.apple.com/app/id6819734702",
+    "bg": "#0f1318",
+    "version": "20261203",
+    "shots": [
+      {
+        "file": "1.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "2.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "3.webp",
+        "w": 720,
+        "h": 1565
+      },
+      {
+        "file": "4.webp",
+        "w": 720,
+        "h": 1565
+      }
+    ]
   }
 }

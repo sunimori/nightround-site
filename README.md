@@ -1,9 +1,11 @@
 # Nightround website
 
-Self-contained static site. `dist/` is ready to publish with no build command.
+Static site for https://nightround.sunimori.com: home, support and privacy pages in 11 languages. GitHub Pages builds and publishes `dist/` on every push to `main` (`.github/workflows/pages.yml`).
 
-To regenerate after changing `content/*.json`, `style.css` or `assets/`, run `python3 build.py`. Python standard library only; no package installation.
+- `content/games.json`: this game's copy per language (tagline, intro, features, screenshot captions, facts, purchase line), App Store URL and screenshot list.
+- `content/common.json`: shared interface, support and privacy text.
+- `assets/`: app icon and screenshots. `style.css`: presentation.
 
-English uses `/`; other languages use their BCP 47 locale paths. Each locale includes home, support and privacy pages with reciprocal hreflang links. All user-facing text is pre-rendered; language links preserve the current page. There are no scripts, forms, cookies, analytics or external assets.
+Rebuild and check locally with `python3 build.py && python3 check.py`. Python standard library only; the pages have no scripts, forms, cookies or external assets.
 
-The retained `.openai/hosting.json` is managed by the Site owner. Canonical URLs use the intended custom domain `https://nightround.sunimori.com`; deployment and DNS verification are separate.
+Generated from `websites/` in the GuardRogueGame repository (`python3 websites/build.py nightround`). Edit there and rebuild, so the four game sites stay consistent.
