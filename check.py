@@ -21,6 +21,8 @@ SHORT = {code: short for code, _, short in SPEC}
 RTL = {"ar"}
 PAGES = ("home", "support", "privacy")
 SCRIPT = re.compile(r'<script src="/assets/language\.js\?v=[^"]+" defer></script>')
+HELP = re.compile(r'<script src="/assets/showcase/help\.js\?v=[0-9a-f]{10}" defer></script>')
+HELP_STYLE = re.compile(r'<link rel="stylesheet" href="/assets/showcase/help\.css\?v=[0-9a-f]{10}">')
 SCENE = re.compile(r'<script src="/assets/showcase/home\.js\?v=[0-9a-f]{10}" defer></script>')
 SCENE_STYLE = re.compile(r'<link rel="stylesheet" data-showcase media="not all" href="/assets/showcase/home\.css\?v=[0-9a-f]{10}">')
 problems = []
@@ -92,10 +94,16 @@ def check(slug, game):
         # Its script and stylesheet carry a content hash, so a new showcase never meets an old cached file.
         if len(SCENE.findall(text)) != int(kind == "home") or len(SCENE_STYLE.findall(text)) != int(kind == "home"):
             problems.append(f"{slug}/{rel}: unexpected showcase script or stylesheet (each needs ?v=<hash>)")
-        scripts = re.findall(r"<script\b", SCENE.sub("", text))
+        if len(HELP.findall(text)) != int(kind != "home") or len(HELP_STYLE.findall(text)) != int(kind != "home"):
+            problems.append(f"{slug}/{rel}: unexpected support script or stylesheet (each needs ?v=<hash>)")
+        scripts = re.findall(r"<script\b", HELP.sub("", SCENE.sub("", text)))
         if re.search(r"<(form|iframe)\b", text) or len(scripts) != 1 or len(SCRIPT.findall(text)) != 1:
-            problems.append(f"{slug}/{rel}: unexpected script outside the menu and homepage showcase; no form/iframe")
+            problems.append(f"{slug}/{rel}: unexpected script outside the menu and approved page scripts; no form/iframe")
         check_menu(f"{slug}/{rel}", text, lang, kind)
+        # The 1024-pixel icon.png is only for link previews (og:image): browsers would download all of it for an
+        # icon shown at 34-112 pixels, so pages use icon-320.webp, icon-64.png (tab) and icon-180.png (home screen).
+        if re.search(r'(?:src|href)="/assets/icon\.png"', text):
+            problems.append(f"{slug}/{rel}: loads the full-size icon.png; use icon-320.webp, icon-64.png or icon-180.png")
         for url in re.findall(r'(?:href|src)="(/[^"]*)"', text):
             path = url.split("?")[0].split("#")[0]
             target = dist / path.lstrip("/")

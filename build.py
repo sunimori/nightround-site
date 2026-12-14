@@ -95,12 +95,12 @@ def home(game, lang, t, c, email_link):
 <section class="hero"><div class="hero-bg" aria-hidden="true" style="background-image:url(/assets/shots/{shot_dir}/{esc(shots[0]["file"])})"></div><div class="wrap hero-grid">
 <div class="hero-copy"><p class="eyebrow">{esc(c["genre"])}</p><h1>{esc(c["name"])}</h1><p class="tagline">{esc(c["tagline"])}</p><p class="lead">{esc(c["intro"])}</p>
 <div class="hero-actions">{cta(game, t)}{support_link}</div><ul class="facts">{facts}</ul></div>
-<div class="hero-visual"><div class="phone phone-hero">{shot(c, shot_dir, 0, shots[0], eager=True)}</div><img class="hero-icon" src="/assets/icon.png" width="1024" height="1024" alt=""></div>
+<div class="hero-visual"><div class="phone phone-hero">{shot(c, shot_dir, 0, shots[0], eager=True)}</div><img class="hero-icon" src="/assets/icon-320.webp" width="320" height="320" alt=""></div>
 </div></section>
 <section class="band wrap" aria-labelledby="shots-title"><div class="band-head"><p class="kicker">01</p><h2 id="shots-title">{esc(t["shotsTitle"])}</h2></div><div class="gallery" tabindex="0">{gallery}</div></section>
 <section class="band wrap" aria-labelledby="features-title"><div class="band-head"><p class="kicker">02</p><h2 id="features-title">{esc(t["featuresTitle"])}</h2></div><div class="features">{features}</div></section>
 <section class="band wrap split"><div class="band-head"><p class="kicker">03</p><h2>{esc(t["freeFull"])}</h2></div><div class="split-body"><p class="big-text">{esc(c["purchase"])}</p><h3 class="mini-title">{esc(t["gameLanguages"])}</h3>{languages(game)}</div></section>
-<section class="wrap closing"><div class="closing-card"><img class="closing-icon" src="/assets/icon.png" width="1024" height="1024" alt="" loading="lazy"><h2>{esc(t["closingTitle"])}</h2><p>{esc(c["summary"])}</p><div class="hero-actions center">{cta(game, t)}</div>
+<section class="wrap closing"><div class="closing-card"><img class="closing-icon" src="/assets/icon-320.webp" width="320" height="320" alt="" loading="lazy"><h2>{esc(t["closingTitle"])}</h2><p>{esc(c["summary"])}</p><div class="hero-actions center">{cta(game, t)}</div>
 <p class="closing-help">{esc(t["helpTitle"])} <a href="{esc(email_link)}">{esc(t["contact"])}</a> · <a href="https://sunimori.com/#products">{esc(t["moreGames"])}</a></p></div></section>
 </main>'''
 
@@ -147,8 +147,8 @@ def render(game, lang, page, showcase=""):
     direction = "rtl" if lang in RTL else "ltr"
     showcase = showcase if page == 'home' else ''
     return f'''<!doctype html>
-<html lang="{esc(lang)}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="{esc(game["bg"])}"><title>{esc(title)}</title><meta name="description" content="{esc(description)}">{store_meta}<link rel="canonical" href="{esc(canonical)}">{alternate}<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="{esc(game["name"])}"><meta property="og:image" content="{esc(game["origin"])}/assets/icon.png"><link rel="icon" href="/assets/icon.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/style.css?v={esc(game["version"])}"><script src="/assets/language.js?v={esc(game["version"])}" defer></script>{showcase}</head>
-<body class="page-{page}" style="--accent:{esc(game["accent"])};--bg:{esc(game["bg"])}"><a class="skip" href="#main">{esc(t["skip"])}</a><header class="site-header"><div class="wrap header-row"><a class="brand" href="{route(lang, "home")}"><img src="/assets/icon.png" width="1024" height="1024" alt="">{esc(c["name"])}</a><nav aria-label="{esc(c["name"])}">{nav}</nav>{language_menu(lang, page, t)}</div></header>
+<html lang="{esc(lang)}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="{esc(game["bg"])}"><title>{esc(title)}</title><meta name="description" content="{esc(description)}">{store_meta}<link rel="canonical" href="{esc(canonical)}">{alternate}<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="{esc(game["name"])}"><meta property="og:image" content="{esc(game["origin"])}/assets/icon.png"><link rel="icon" href="/assets/icon-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon-180.png"><link rel="stylesheet" href="/assets/style.css?v={esc(game["version"])}"><script src="/assets/language.js?v={esc(game["version"])}" defer></script>{showcase}</head>
+<body class="page-{page}" style="--accent:{esc(game["accent"])};--bg:{esc(game["bg"])}"><a class="skip" href="#main">{esc(t["skip"])}</a><header class="site-header"><div class="wrap header-row"><a class="brand" href="{route(lang, "home")}"><img src="/assets/icon-320.webp" width="320" height="320" alt="">{esc(c["name"])}</a><nav aria-label="{esc(c["name"])}">{nav}</nav>{language_menu(lang, page, t)}</div></header>
 {main}
 <footer class="site-footer"><div class="wrap footer-row"><span>© 2026 <a href="https://sunimori.com/">Sunimori</a> <span class="divider-dot">·</span> {esc(t["byline"])}</span><div class="footer-links"><a href="{route(lang, "support")}">{esc(t["support"])}</a><a href="{route(lang, "privacy")}">{esc(t["privacy"])}</a><a href="{esc(email_link)}">{EMAIL}</a></div></div></footer></body></html>
 '''
@@ -165,6 +165,9 @@ def showcase_links(src):
             f'media="not all" href="{stamp("home.css")}"><script src="{stamp("home.js")}" defer></script>')
 
 
+from help_center import HelpCenter
+
+
 def build(slug):
     game = GAMES[slug]
     site = ROOT if STANDALONE else ROOT / slug
@@ -174,6 +177,7 @@ def build(slug):
         shutil.rmtree(dist)
     shutil.copytree(src, dist / "assets")
     links = showcase_links(src)
+    center = HelpCenter(dist, slug, game["name"], game["store"], game=True)
     shutil.copyfile(ROOT / "style.css", dist / "assets/style.css")
     shutil.copyfile(ROOT / "language.js", dist / "assets/language.js")
     assert set(game["languages"]) <= set(LOCALES), f"{slug}: game language without a website locale"
@@ -190,7 +194,10 @@ def build(slug):
         for page in PAGES:
             target = dist / route(lang, page).lstrip("/") / "index.html"
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(render(game, lang, page, links), encoding="utf-8")
+            doc = render(game, lang, page, links)
+            if page != "home":
+                doc = center.render(doc, page, lang)
+            target.write_text(doc, encoding="utf-8")
             urls.append(game["origin"] + route(lang, page))
     (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{esc(u)}</loc></url>' for u in urls) + '</urlset>\n', encoding="utf-8")
     (dist / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {game["origin"]}/sitemap.xml\n', encoding="utf-8")
@@ -203,7 +210,8 @@ def build(slug):
         (site / "source-site.json").write_text(json.dumps({"site": slug, "languages": list(LOCALES)}, indent=2) + "\n", encoding="utf-8")
         (site / "content/games.json").write_text(json.dumps({slug: game}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         (site / "content/common.json").write_text(json.dumps({l: COMMON[l] for l in sorted(LOCALES)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        for name in ("build.py", "check.py", "style.css", "language.js"):
+        shutil.copytree(ROOT / "help", site / "help", dirs_exist_ok=True)
+        for name in ("build.py", "check.py", "style.css", "language.js", "help_center.py"):
             shutil.copyfile(ROOT / name, site / name)
         if (site / "assets").exists():
             shutil.rmtree(site / "assets")
