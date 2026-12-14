@@ -1,16 +1,17 @@
 {
   "site": "nightround",
   "languages": [
-    "de",
     "en",
-    "es",
-    "fr",
-    "it",
+    "zh-Hans",
+    "zh-Hant",
     "ja",
     "ko",
+    "es",
+    "fr",
+    "de",
     "pt-BR",
+    "it",
     "ru",
-    "zh-Hans",
-    "zh-Hant"
+    "ar"
   ]
 }
