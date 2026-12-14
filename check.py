@@ -21,6 +21,8 @@ SHORT = {code: short for code, _, short in SPEC}
 RTL = {"ar"}
 PAGES = ("home", "support", "privacy")
 SCRIPT = re.compile(r'<script src="/assets/language\.js\?v=[^"]+" defer></script>')
+SCENE = re.compile(r'<script src="/assets/showcase/home\.js\?v=[0-9a-f]{10}" defer></script>')
+SCENE_STYLE = re.compile(r'<link rel="stylesheet" data-showcase media="not all" href="/assets/showcase/home\.css\?v=[0-9a-f]{10}">')
 problems = []
 sys.stdout.reconfigure(errors="backslashreplace")  # problem lines may hold Arabic or CJK text
 
@@ -87,10 +89,10 @@ def check(slug, game):
         if text.count("<h1") != 1:
             problems.append(f"{slug}/{rel}: needs exactly one h1")
         # Only the homepage may load the additional local showcase script.
-        scene = '<script src="/assets/showcase/home.js" defer></script>'
-        if text.count(scene) != int(kind == "home"):
-            problems.append(f"{slug}/{rel}: unexpected showcase script count")
-        scripts = re.findall(r"<script\b", text.replace(scene, ""))
+        # Its script and stylesheet carry a content hash, so a new showcase never meets an old cached file.
+        if len(SCENE.findall(text)) != int(kind == "home") or len(SCENE_STYLE.findall(text)) != int(kind == "home"):
+            problems.append(f"{slug}/{rel}: unexpected showcase script or stylesheet (each needs ?v=<hash>)")
+        scripts = re.findall(r"<script\b", SCENE.sub("", text))
         if re.search(r"<(form|iframe)\b", text) or len(scripts) != 1 or len(SCRIPT.findall(text)) != 1:
             problems.append(f"{slug}/{rel}: unexpected script outside the menu and homepage showcase; no form/iframe")
         check_menu(f"{slug}/{rel}", text, lang, kind)

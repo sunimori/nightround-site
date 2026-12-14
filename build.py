@@ -7,6 +7,7 @@ Python standard library only. Local homepage effects and language menu; no forms
 """
 from pathlib import Path
 import argparse
+import hashlib
 import html
 import json
 import shutil
@@ -129,7 +130,7 @@ def legal(game, lang, page, t, c, email_link):
     return main + f'<p><a class="email" href="{esc(email_link)}">{EMAIL}</a></p></main>'
 
 
-def render(game, lang, page):
+def render(game, lang, page, showcase=""):
     t, c = COMMON[lang], game["copy"][lang]
     canonical = game["origin"] + route(lang, page)
     title = f'{c["name"]} — {c["tagline"]}' if page == "home" else f'{c["name"]} — {t[page]}'
@@ -144,13 +145,24 @@ def render(game, lang, page):
     main = home(game, lang, t, c, email_link) if page == "home" else legal(game, lang, page, t, c, email_link)
     store_meta = f'<meta name="apple-itunes-app" content="app-id={game["store"].rsplit("id", 1)[1]}">' if game.get("store") else ''
     direction = "rtl" if lang in RTL else "ltr"
-    showcase = '<link rel="preload" as="image" href="/assets/showcase/cover.webp"><link rel="stylesheet" data-showcase media="not all" href="/assets/showcase/home.css"><script src="/assets/showcase/home.js" defer></script>' if page == 'home' else ''
+    showcase = showcase if page == 'home' else ''
     return f'''<!doctype html>
 <html lang="{esc(lang)}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="{esc(game["bg"])}"><title>{esc(title)}</title><meta name="description" content="{esc(description)}">{store_meta}<link rel="canonical" href="{esc(canonical)}">{alternate}<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="{esc(game["name"])}"><meta property="og:image" content="{esc(game["origin"])}/assets/icon.png"><link rel="icon" href="/assets/icon.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/style.css?v={esc(game["version"])}"><script src="/assets/language.js?v={esc(game["version"])}" defer></script>{showcase}</head>
 <body class="page-{page}" style="--accent:{esc(game["accent"])};--bg:{esc(game["bg"])}"><a class="skip" href="#main">{esc(t["skip"])}</a><header class="site-header"><div class="wrap header-row"><a class="brand" href="{route(lang, "home")}"><img src="/assets/icon.png" width="1024" height="1024" alt="">{esc(c["name"])}</a><nav aria-label="{esc(c["name"])}">{nav}</nav>{language_menu(lang, page, t)}</div></header>
 {main}
 <footer class="site-footer"><div class="wrap footer-row"><span>© 2026 <a href="https://sunimori.com/">Sunimori</a> <span class="divider-dot">·</span> {esc(t["byline"])}</span><div class="footer-links"><a href="{route(lang, "support")}">{esc(t["support"])}</a><a href="{route(lang, "privacy")}">{esc(t["privacy"])}</a><a href="{esc(email_link)}">{EMAIL}</a></div></div></footer></body></html>
 '''
+
+
+def showcase_links(src):
+    """The homepage's showcase files. Browsers keep files for a while, so the script and stylesheet are linked with
+    a hash of their content (line endings ignored, so every platform builds the same pages): a new showcase never
+    meets an old file."""
+    def stamp(name):
+        data = (src / "showcase" / name).read_bytes().replace(b"\r\n", b"\n")
+        return f"/assets/showcase/{name}?v={hashlib.sha256(data).hexdigest()[:10]}"
+    return (f'<link rel="preload" as="image" href="/assets/showcase/cover.webp"><link rel="stylesheet" data-showcase '
+            f'media="not all" href="{stamp("home.css")}"><script src="{stamp("home.js")}" defer></script>')
 
 
 def build(slug):
@@ -161,6 +173,7 @@ def build(slug):
     if dist.exists():
         shutil.rmtree(dist)
     shutil.copytree(src, dist / "assets")
+    links = showcase_links(src)
     shutil.copyfile(ROOT / "style.css", dist / "assets/style.css")
     shutil.copyfile(ROOT / "language.js", dist / "assets/language.js")
     assert set(game["languages"]) <= set(LOCALES), f"{slug}: game language without a website locale"
@@ -177,7 +190,7 @@ def build(slug):
         for page in PAGES:
             target = dist / route(lang, page).lstrip("/") / "index.html"
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(render(game, lang, page), encoding="utf-8")
+            target.write_text(render(game, lang, page, links), encoding="utf-8")
             urls.append(game["origin"] + route(lang, page))
     (dist / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{esc(u)}</loc></url>' for u in urls) + '</urlset>\n', encoding="utf-8")
     (dist / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {game["origin"]}/sitemap.xml\n', encoding="utf-8")
