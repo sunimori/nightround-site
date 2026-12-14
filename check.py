@@ -86,9 +86,13 @@ def check(slug, game):
         lang, kind = locate(rel)
         if text.count("<h1") != 1:
             problems.append(f"{slug}/{rel}: needs exactly one h1")
-        scripts = re.findall(r"<script\b", text)
+        # Only the homepage may load the additional local showcase script.
+        scene = '<script src="/assets/showcase/home.js" defer></script>'
+        if text.count(scene) != int(kind == "home"):
+            problems.append(f"{slug}/{rel}: unexpected showcase script count")
+        scripts = re.findall(r"<script\b", text.replace(scene, ""))
         if re.search(r"<(form|iframe)\b", text) or len(scripts) != 1 or len(SCRIPT.findall(text)) != 1:
-            problems.append(f"{slug}/{rel}: only the deferred /assets/language.js script is allowed; no form/iframe")
+            problems.append(f"{slug}/{rel}: unexpected script outside the menu and homepage showcase; no form/iframe")
         check_menu(f"{slug}/{rel}", text, lang, kind)
         for url in re.findall(r'(?:href|src)="(/[^"]*)"', text):
             path = url.split("?")[0].split("#")[0]

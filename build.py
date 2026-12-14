@@ -3,8 +3,7 @@
 
 Run from websites/ (all sites, or name some) to refresh each site's standalone
 copy in websites/<slug>/, or run inside a standalone site to rebuild its dist/.
-Python standard library only. One small script (language.js, the language
-menu); no forms, cookies or external assets.
+Python standard library only. Local homepage effects and language menu; no forms, cookies or external assets.
 """
 from pathlib import Path
 import argparse
@@ -145,8 +144,9 @@ def render(game, lang, page):
     main = home(game, lang, t, c, email_link) if page == "home" else legal(game, lang, page, t, c, email_link)
     store_meta = f'<meta name="apple-itunes-app" content="app-id={game["store"].rsplit("id", 1)[1]}">' if game.get("store") else ''
     direction = "rtl" if lang in RTL else "ltr"
+    showcase = '<link rel="preload" as="image" href="/assets/showcase/cover.webp"><link rel="stylesheet" data-showcase media="not all" href="/assets/showcase/home.css"><script src="/assets/showcase/home.js" defer></script>' if page == 'home' else ''
     return f'''<!doctype html>
-<html lang="{esc(lang)}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="{esc(game["bg"])}"><title>{esc(title)}</title><meta name="description" content="{esc(description)}">{store_meta}<link rel="canonical" href="{esc(canonical)}">{alternate}<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="{esc(game["name"])}"><meta property="og:image" content="{esc(game["origin"])}/assets/icon.png"><link rel="icon" href="/assets/icon.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/style.css?v={esc(game["version"])}"><script src="/assets/language.js?v={esc(game["version"])}" defer></script></head>
+<html lang="{esc(lang)}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><meta name="theme-color" content="{esc(game["bg"])}"><title>{esc(title)}</title><meta name="description" content="{esc(description)}">{store_meta}<link rel="canonical" href="{esc(canonical)}">{alternate}<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}"><meta property="og:site_name" content="{esc(game["name"])}"><meta property="og:image" content="{esc(game["origin"])}/assets/icon.png"><link rel="icon" href="/assets/icon.png" type="image/png"><link rel="apple-touch-icon" href="/assets/icon.png"><link rel="stylesheet" href="/assets/style.css?v={esc(game["version"])}"><script src="/assets/language.js?v={esc(game["version"])}" defer></script>{showcase}</head>
 <body class="page-{page}" style="--accent:{esc(game["accent"])};--bg:{esc(game["bg"])}"><a class="skip" href="#main">{esc(t["skip"])}</a><header class="site-header"><div class="wrap header-row"><a class="brand" href="{route(lang, "home")}"><img src="/assets/icon.png" width="1024" height="1024" alt="">{esc(c["name"])}</a><nav aria-label="{esc(c["name"])}">{nav}</nav>{language_menu(lang, page, t)}</div></header>
 {main}
 <footer class="site-footer"><div class="wrap footer-row"><span>© 2026 <a href="https://sunimori.com/">Sunimori</a> <span class="divider-dot">·</span> {esc(t["byline"])}</span><div class="footer-links"><a href="{route(lang, "support")}">{esc(t["support"])}</a><a href="{route(lang, "privacy")}">{esc(t["privacy"])}</a><a href="{esc(email_link)}">{EMAIL}</a></div></div></footer></body></html>
@@ -251,7 +251,7 @@ Static site for {origin}: home, support and privacy pages in 12 languages (Engli
 - `content/common.json`: shared interface, support and privacy text.
 - `assets/`: app icon and screenshots. `style.css`: presentation. `language.js`: the language menu (keyboard and open/close only; it stores nothing and never reads the browser language).
 
-Rebuild and check locally with `python3 build.py && python3 check.py`. Python standard library only; the only script is `language.js`, and the pages have no forms, cookies or external assets.
+Rebuild and check locally with `python3 build.py && python3 check.py`. Python standard library only; `assets/showcase/` enhances the homepage and `language.js` powers the language menu, and the pages have no forms, cookies or external assets.
 
 Generated from `websites/` in the GuardRogueGame repository (`python3 websites/build.py {slug}`). Edit there and rebuild, so the four game sites stay consistent.
 """
